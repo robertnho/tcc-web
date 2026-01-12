@@ -1,0 +1,13 @@
+# TCC Web — Curso Técnico em TI
+
+## Semana 1 — Sistemas Operacionais
+
+### Segunda-feira
+Hoje estudei como funciona um sistema operacional, entendendo:
+- O que são processos
+- Como funciona a multitarefa
+- Como o sistema gerencia memória RAM
+- Visualização de processos no Gerenciador de Tarefas e PowerShell
+
+Aprendi que um programa só se torna um processo quando é executado
+e que cada processo possui um identificador próprio.
